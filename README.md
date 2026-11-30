@@ -61,15 +61,15 @@ const dima = {
 
 | | Repo | Latest change | Date |
 | --- | --- | --- | --- |
+| 🟢 | [**world-of-agents**](https://github.com/kremendev/world-of-agents)<br><sub>TypeScript</sub> | [Dima's desktop pass of v4.0.0 \(26 Nov, woa-m2-test\), recorded in docs…](https://github.com/kremendev/world-of-agents/commit/88be4a6828218269e4c09c9b576ce46fd31f9a53)<br><sub>+99 more in 30 days</sub> | 26 Nov 2026 |
 | 🟢 | [**github-profile-builder**](https://github.com/kremendev/github-profile-builder)<br><sub>Python</sub> | [Add social preview image](https://github.com/kremendev/github-profile-builder/commit/a58d0d9f86dafdb13c303bbaac1a8dbda6f0bd72)<br><sub>+6 more in 30 days</sub> | 22 Nov 2026 |
-| 🟢 | [**highland-wheelhouse**](https://github.com/kremendev/highland-wheelhouse)<br><sub>CSS</sub> | [Restore minified Lightbox](https://github.com/kremendev/highland-wheelhouse/commit/465a05b4a7b5ff97ea4ebc3500bccc1b86405ef5)<br><sub>+20 more in 30 days</sub> | 22 Nov 2026 |
-| 🟢 | [**world-of-agents**](https://github.com/kremendev/world-of-agents)<br><sub>TypeScript</sub> | [docs: folder trust and Dima's answers \(16 Nov\): the README's setup ge…](https://github.com/kremendev/world-of-agents/commit/a323dea25b3fe0a20fb2930769c00deeeab9e701)<br><sub>+99 more in 30 days</sub> | 16 Nov 2026 |
-| 🟡 | [**good-prompt-reminder**](https://github.com/kremendev/good-prompt-reminder) | [Add good-prompt-reminder skill](https://github.com/kremendev/good-prompt-reminder/commit/207151226443123a6b7109cae8331f07075bf872) | 24 Oct 2026 |
+| 🟡 | [**highland-wheelhouse**](https://github.com/kremendev/highland-wheelhouse)<br><sub>CSS</sub> | [Restore minified Lightbox](https://github.com/kremendev/highland-wheelhouse/commit/465a05b4a7b5ff97ea4ebc3500bccc1b86405ef5)<br><sub>+16 more in 30 days</sub> | 22 Nov 2026 |
 | 🟡 | [**pinhole-manual**](https://github.com/kremendev/pinhole-manual)<br><sub>HTML</sub> | <sub>no commits in the last 30 days</sub> | 3 Nov 2026 |
+| 🟡 | [**pinhole-ai**](https://github.com/kremendev/pinhole-ai)<br><sub>HTML</sub> | <sub>no commits in the last 30 days</sub> | 3 Nov 2026 |
 
-**Recently shipped:** [world-of-agents v3.10.0](https://github.com/kremendev/world-of-agents/releases/tag/v3.10.0) (17 Nov) · [world-of-agents v3.8.0](https://github.com/kremendev/world-of-agents/releases/tag/v3.8.0) (16 Nov) · [world-of-agents v3.7.0](https://github.com/kremendev/world-of-agents/releases/tag/v3.7.0) (16 Nov)
+**Recently shipped:** [world-of-agents v4.0.0](https://github.com/kremendev/world-of-agents/releases/tag/v4.0.0) (26 Nov) · [world-of-agents v3.10.0](https://github.com/kremendev/world-of-agents/releases/tag/v3.10.0) (17 Nov) · [world-of-agents v3.8.0](https://github.com/kremendev/world-of-agents/releases/tag/v3.8.0) (16 Nov)
 
-<sub>Last 30 days: 129 commits across 5 repos, mostly TypeScript. 🟢 this week · 🟡 this month · ⚪ quieter. Updated automatically from my 5 most recently active public repos.</sub>
+<sub>Last 30 days: 124 commits across 5 repos, mostly TypeScript. 🟢 this week · 🟡 this month · ⚪ quieter. Updated automatically from my 5 most recently active public repos.</sub>
 <!-- analyser:end -->
 
 ## 🛰️ Side quests
